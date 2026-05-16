@@ -1,0 +1,29 @@
+
+> indian-tax-calculator@0.0.0 build
+> vite build
+
+vite v6.4.2 building for production...
+transforming...
+✓ 55 modules transformed.
+✗ Build failed in 425ms
+error during build:
+src/taxEngine.js (8:16): "calc80CTotal" is not exported by "src/utils.js", imported by "src/taxEngine.js".
+file: /Users/rohitdoad/Desktop/AI Pro/TaxAppNew/src/taxEngine.js:8:16
+
+ 6:   REBATE_87A_OLD_MAX, CESS_RATE, HRA_METRO_PCT, HRA_NONMETRO_PCT, NEW_REGIME_SLABS, getOldSlabs
+ 7: } from './constants';
+ 8: import { toNum, calc80CTotal } from './utils';
+                    ^
+ 9: 
+10: function n(val) {
+
+    at getRollupError (file:///Users/rohitdoad/Desktop/AI%20Pro/TaxAppNew/node_modules/rollup/dist/es/shared/parseAst.js:406:41)
+    at error (file:///Users/rohitdoad/Desktop/AI%20Pro/TaxAppNew/node_modules/rollup/dist/es/shared/parseAst.js:402:42)
+    at Module.error (file:///Users/rohitdoad/Desktop/AI%20Pro/TaxAppNew/node_modules/rollup/dist/es/shared/node-entry.js:17390:16)
+    at Module.traceVariable (file:///Users/rohitdoad/Desktop/AI%20Pro/TaxAppNew/node_modules/rollup/dist/es/shared/node-entry.js:17823:29)
+    at ModuleScope.findVariable (file:///Users/rohitdoad/Desktop/AI%20Pro/TaxAppNew/node_modules/rollup/dist/es/shared/node-entry.js:15413:39)
+    at FunctionScope.findVariable (file:///Users/rohitdoad/Desktop/AI%20Pro/TaxAppNew/node_modules/rollup/dist/es/shared/node-entry.js:5682:38)
+    at FunctionBodyScope.findVariable (file:///Users/rohitdoad/Desktop/AI%20Pro/TaxAppNew/node_modules/rollup/dist/es/shared/node-entry.js:5682:38)
+    at Identifier.bind (file:///Users/rohitdoad/Desktop/AI%20Pro/TaxAppNew/node_modules/rollup/dist/es/shared/node-entry.js:5449:40)
+    at CallExpression.bind (file:///Users/rohitdoad/Desktop/AI%20Pro/TaxAppNew/node_modules/rollup/dist/es/shared/node-entry.js:2831:23)
+    at CallExpression.bind (file:///Users/rohitdoad/Desktop/AI%20Pro/TaxAppNew/node_modules/rollup/dist/es/shared/node-entry.js:12522:15)
